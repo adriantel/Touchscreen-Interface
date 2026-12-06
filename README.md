@@ -41,7 +41,7 @@ P4/
 │       └── EMULE_ADC.vo
 │
 ├── docs/
-│   ├── memoria.pdf
+│   ├── Project_4_Report.pdf
 │   └── evidencias/
 │
 ├── signaltap/

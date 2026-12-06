@@ -16,6 +16,10 @@ simulation/
 *.qws
 *.done
 *.bak
+*.sld
+qar_info.json
+*_assignment_defaults.qdf
+assignment_defaults.qdf
 
 # Programming files
 *.sof
@@ -42,3 +46,4 @@ desktop.ini
 *.tmp
 *.swp
 *~
+
