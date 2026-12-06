@@ -1,0 +1,44 @@
+
+# Quartus generated directories
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Quartus generated files
+*.rpt
+*.summary
+*.msg
+*.smsg
+*.pin
+*.jdi
+*.cdf
+*.qws
+*.done
+*.bak
+
+# Programming files
+*.sof
+*.pof
+*.jic
+*.rbf
+
+# ModelSim generated files
+*.wlf
+transcript
+modelsim.ini
+*_run_msim_*.do
+*.qdb
+*.qpg
+*.qtl
+*.sdo
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
